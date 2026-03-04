@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Explore Kerala</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body{
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+}
+
+/* Navbar */
+.navbar{
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Card Styling */
+.card {
+  transition: all 0.4s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* Button Hover */
+.btn-primary {
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+.rates:hover{
+  transform:scale(1.05); 
+}
+/* About Cards Hover Effect */
+.about-card {
+  transition: all 0.4s ease;
+  border-radius: 15px;
+}
+
+.about-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img src="ktp.png" alt="logo" width="150">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#destination">Destinations</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#hotel">Hotels</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  
+</nav>
+
+
+<!-- Carousel -->
+<div id="carouselExampleIndicators" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="alla water.jpeg" class="d-block w-100" alt="Alleppey">
+    </div>
+
+    <div class="carousel-item">
+      <img src="Koval beach.jpeg" class="d-block w-100" alt="beach">
+    </div>
+
+    <div class="carousel-item">
+      <img src="Kollam.jpg" class="d-block w-100" alt="kollam">
+    </div>
+
+    <div class="carousel-item">
+      <img src="munnar1.jpg" class="d-block w-100" alt="munnar">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+<h1 class="text-center p-5 mb-5 mt-5">Explore Kerala🏝️🌊❤️</h1>
+
+<div class="w-100 bg-dark-subtle p-5 mb-5 text-center">
+  <p>Kerala is one of the most beautiful places in India, known for its calm backwaters and green landscapes.
+The state attracts many tourists with its clean beaches, tea gardens, and cool hill stations.
+People visit Kerala to relax in houseboats, enjoy nature, and experience its rich culture.</p>
+  <button class="btn btn-primary btn-lg">Plan Your Trip</button>
+</div>
+
+<h2 id="destination" class="fs-1 p-5 mt-5 text-center">
+  Popular Destinations
+</h2>
+
+<div class="row g-4">
+
+  <!-- Card 1 -->
+  <div class="col-md-3">
+    <div class="card h-100" >
+      <img src="alla water.jpeg" class="card-img-top" alt="Alleppey">
+      <div class="card-body">
+        <h5 class="card-title">Alleppey Water</h5>
+        <p class="card-text">Alleppey Water is a famous backwater destination in Kerala. It is known for its beautiful canals.</p>
+        <a href="#" class="btn btn-primary">Read More</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="col-md-3">
+    <div class="card h-100">
+      <img src="koval beach.jpeg" class="card-img-top" alt="Kovalam">
+      <div class="card-body">
+        <h5 class="card-title">Kovalam Beach </h5>
+        <p class="card-text">Kovalam Beach is a popular beach in Kerala. It is famous for its lighthouse, scenic beauty, and relaxing atmosphere.</p>
+        <a href="#" class="btn btn-primary">Read More</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="col-md-3">
+    <div class="card h-100">
+      <img src="Kollam.jpg" class="card-img-top" alt="Kollam">
+      <div class="card-body">
+        <h5 class="card-title">Kollam</h5>
+        <p class="card-text">Kollam is a beautiful city in Kerala, known for its backwaters and beaches.It is famous for Ashtamudi Lake.</p>
+        <a href="#" class="btn btn-primary">Read More</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="col-md-3">
+    <div class="card h-100">
+      <img src="munnar1.jpg" class="card-img-top" alt="Munnar">
+      <div class="card-body">
+        <h5 class="card-title">Munnar</h5>
+        <p class="card-text">Munnar is a beautiful hill station in Kerala, famous for its tea plantations and cool climate.It is known for its green hills.</p>
+        <a href="#" class="btn btn-primary">Read More</a>
+      </div>
+    </div>
+  </div>
+</div> 
+</div> 
+
+<!--About-->
+<h2 id="about" class="fs-1 p-5 mt-5 text-center">ABOUT</h2>
+<div class="row">
+<div class="col-6">
+<div  class="bg-primary text-white p-5 mt-5 mb-5 about-card">
+  <h2 >Rates</h2>
+  <p>The overall rates and entry fees for the major Kerala tourist destinations—Alappuzha (Alleppey), Kovalam Beach, Kollam, and Munnar—are generally moderate and suitable for different budget travelers. Most natural attractions such as beaches, lakes, dams, and tea plantations do not charge any entry fee, which makes sightseeing economical for tourists..
+  </p>
+  
+</div>
+</div>
+<!--2-->
+<div class="col-6">
+<div class="bg-dark-subtle p-5 mt-5 mb-5 about-card">
+  <h2 >Fees</h2>
+  <p>Regarding fees and rates, most natural attractions such as beaches, lakes, and dams generally have free entry, making Kerala relatively budget-friendly for sightseeing. However, certain activities and special attractions require payment. Houseboat cruises in Alleppey typically range from ₹6,000 to ₹12,000 per day depending on the type of boat and facilities provided, while shikara boat rides usually cost between ₹800 and ₹2,000.
+  </p>
+  
+</div>
+</div>
+<!--3-->
+<div class="col-6">
+<div class="bg-success p-5 mt-5 mb-5 about-card">
+  <h2 >Popular Sites</h2>
+<p>The major tourist destinations of Kerala—Alappuzha (Alleppey), Kovalam Beach, Kollam, and Munnar—are home to many well-known and frequently visited tourist attractions. These popular sites together showcase the natural beauty, coastal charm, backwater life, and hill-station scenery of Kerala.</p>
+
+</div>
+</div>
+<!--4-->
+<div class="col-6">
+<div class="bg-warning text-white p-5 mt-5 mb-5 about-card">
+  <h2 >Features</h2>
+ <p>The major Kerala destinations—Alappuzha (Alleppey), Kovalam Beach, Kollam, and Munnar—are well known for their distinctive natural and tourism features that together represent the diversity of Kerala. These places collectively combine backwater tourism, beach recreation, lake scenery, wildlife experiences, and hill-station environments.</p>
+ 
+</div>
+</div>
+</div>
+<!--  CONTACT US SECTION -->
+<section id="contact" class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      
+      <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body text-center p-5">
+
+          <h2 class="fw-bold mb-4 text-primary">CONTACT US</h2>
+
+          <p>Kerala is known for its palm-lined beaches, backwaters, hill stations, 
+            and rich cultural heritage. Plan your dream vacation with us today!
+          </p>
+
+          <a href="mailto:navadeepa824@gmail.com" 
+             class="btn btn-primary btn-lg px-4 rounded-pill">
+             Contact Us For More Information
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- RELAX IN BEAUTIFUL KERALA  -->
+<section id="hotel" class="relax-section text-center my-5">
+
+  <h2>Relax In Beautiful Kerala</h2>
+  <br>
+
+  <div class="container">
+    <img src="https://th.bing.com/th/id/R.975e9bd1c541e2972695f7fb6257b15f?rik=YM8i2luML81gGw&riu=http%3a%2f%2fi1.wp.com%2fwww.romanticbug.com%2fwp-content%2fuploads%2f2015%2f12%2fKumarakom-Lake-Resort.jpg%3fresize%3d1200%252C700&ehk=KuGSt%2fJGp%2b4J90675CCXy3MBpw70ZhuxQszXMzeWets%3d&risl=&pid=ImgRaw&r=0"
+         alt="Kerala Resort"
+         class="img-fluid rounded-4 shadow-lg mb-5">
+  </div>
+
+</section>
+<!--FOOTER  -->
+<footer class="bg-dark mt-5 p-5 text-white text-center">
+
+  <p class="mb-1">&copy; 2026 Tour Kerala Today</p>
+
+  <p class="mb-0">
+    <a href="mailto:navadeepa824@gmail.com" 
+       class="text-white text-decoration-none">
+       Email Us
+    </a>
+  </p>
+
+</footer>
+
+
+
+
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
